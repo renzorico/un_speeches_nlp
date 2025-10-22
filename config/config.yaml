@@ -1,0 +1,4 @@
+gcp:
+  bucket_name: un-speeches-nlp-data
+  data_folder: un_speeches/raw/
+
