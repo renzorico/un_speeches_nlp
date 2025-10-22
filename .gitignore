@@ -1,10 +1,99 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# ==========================
+# 🧠 System / OS
+# ==========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
 
-# Virtual environments
-.venv
+# ==========================
+# 🐍 Python / Virtual env
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+dist/
+build/
+.eggs/
+*.egg-info/
+*.egg
+
+# ==========================
+# 🧩 UV environment
+# ==========================
+.uv/
+uv.lock
+
+# ==========================
+# 📓 Jupyter / Notebooks
+# ==========================
+.ipynb_checkpoints/
+.notebooks_cache/
+*.nbconvert.ipynb
+*.out
+*.log
+
+# ==========================
+# 📊 Data & Cache
+# ==========================
+data/raw/
+data/interim/
+data/cache/
+*.tar.gz
+*.tgz
+*.zip
+*.csv~
+*.tmp
+*.bak
+
+# keep processed small files
+!data/processed/*.parquet
+!data/processed/*.csv
+
+# ==========================
+# ☁️ Cloud / Credentials
+# ==========================
+*.json
+!pyproject.toml
+!config/*.yaml
+
+# ==========================
+# 🧱 VSCode / IDE
+# ==========================
+.vscode/
+.idea/
+*.code-workspace
+
+# ==========================
+# 🌐 Streamlit
+# ==========================
+.streamlit/secrets.toml
+.streamlit/config.toml
+streamlit_app/__pycache__/
+streamlit_app/assets/__pycache__/
+
+# ==========================
+# 🧪 Tests / Reports
+# ==========================
+.coverage
+htmlcov/
+pytest_cache/
+.tox/
+.mypy_cache/
+*.coverage
+*.spec
+
+# ==========================
+# 🪄 Misc
+# ==========================
+logs/
+*.swp
+*.swo
+
