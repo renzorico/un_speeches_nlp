@@ -97,3 +97,4 @@ logs/
 *.swp
 *.swo
 
+data/processed/un_speeches.parquet
