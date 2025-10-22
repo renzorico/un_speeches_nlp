@@ -52,6 +52,8 @@ data/cache/
 *.csv~
 *.tmp
 *.bak
+*.parquet
+*.pkl
 
 # keep processed small files
 !data/processed/*.parquet
