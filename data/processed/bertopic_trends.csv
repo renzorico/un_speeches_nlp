@@ -1,0 +1,45 @@
+Topic,Words,Frequency,Timestamp,Name
+-1,"country, peace, world, uruguay, come",1,1945.922,-1_united_country_international_nations
+0,"united nations, nations, united, work, world",1,1945.922,0_united_united nations_nations_country
+1,"united, united nations, nations, france, country",2,1945.922,1_united_country_people_world
+-1,"country, united, nations, united nations, problem",1,1949.9,-1_united_country_international_nations
+1,"united states, states, united, war, people",1,1949.9,1_united_country_people_world
+-1,"united, international, country, state, atomic",3,1953.8,-1_united_country_international_nations
+-1,"united, country, nations, united nations, people",3,1957.7,-1_united_country_international_nations
+0,"united nations, nations, united, south, africa",1,1957.7,0_united_united nations_nations_country
+1,"people, world, peace, united, government",1,1957.7,1_united_country_people_world
+-1,"country, people, united, state, world",5,1961.6,-1_united_country_international_nations
+0,"country, united, united nations, nations, problem",2,1961.6,0_united_united nations_nations_country
+-1,"united, country, people, nations, united nations",5,1965.5,-1_united_country_international_nations
+-1,"united, nations, united nations, country, people",8,1969.4,-1_united_country_international_nations
+0,"united, united nations, nations, government, country",1,1969.4,0_united_united nations_nations_country
+-1,"country, united, international, nations, united nations",6,1973.3,-1_united_country_international_nations
+0,"country, international, develop, development, general",1,1973.3,0_united_united nations_nations_country
+-1,"international, country, united, people, nations",7,1977.2,-1_united_country_international_nations
+0,"country, international, united, united nations, nations",3,1977.2,0_united_united nations_nations_country
+1,"country, world, united, people, development",1,1977.2,1_united_country_people_world
+-1,"country, united, people, international, world",13,1981.1,-1_united_country_international_nations
+0,"united, swaziland, united nations, nations, delegation",1,1981.1,0_united_united nations_nations_country
+1,"country, united, world, international, united nations",2,1981.1,1_united_country_people_world
+-1,"united, country, international, nations, united nations",11,1985.0,-1_united_country_international_nations
+-1,"country, international, united, nations, united nations",6,1988.9,-1_united_country_international_nations
+0,"united, united nations, nations, country, world",5,1988.9,0_united_united nations_nations_country
+-1,"united, international, nations, united nations, world",14,1992.8,-1_united_country_international_nations
+0,"united nations, nations, world, united, people",1,1992.8,0_united_united nations_nations_country
+1,"country, central, peace, america, united",1,1992.8,1_united_country_people_world
+-1,"country, international, united, nations, united nations",9,1996.7,-1_united_country_international_nations
+0,"united, united nations, nations, country, international",2,1996.7,0_united_united nations_nations_country
+-1,"international, united, nations, united nations, country",13,2000.6,-1_united_country_international_nations
+0,"international, united, united nations, nations, development",1,2000.6,0_united_united nations_nations_country
+1,"international, country, peace, united, people",2,2000.6,1_united_country_people_world
+-1,"international, united, country, development, nations",11,2004.5,-1_united_country_international_nations
+-1,"international, country, united, world, nations",9,2008.4,-1_united_country_international_nations
+0,"country, cape, world, united, united nations",1,2008.4,0_united_united nations_nations_country
+1,"people, united, iraq, international, state",3,2008.4,1_united_country_people_world
+-1,"country, united, development, international, world",10,2012.3,-1_united_country_international_nations
+1,"syrian, united, country, state, international",3,2012.3,1_united_country_people_world
+-1,"united, international, country, nations, united nations",15,2016.2,-1_united_country_international_nations
+0,"united nations, nations, united, africa, ireland",2,2016.2,0_united_united nations_nations_country
+1,"syrian, syria, terrorist, terrorism, country",1,2016.2,1_united_country_people_world
+-1,"country, development, international, united, nations",10,2020.1,-1_united_country_international_nations
+1,"latvia, united, security, united nations, nations",1,2020.1,1_united_country_people_world
